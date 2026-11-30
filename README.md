@@ -14,7 +14,7 @@
 
 <p align="center">
   <b><a href="https://kajayjohnpauldev.github.io/HAKDAAR/">▶ Try it live</a></b> &nbsp;·&nbsp;
-  <a href="docs/Hakdaar_Pitch_Deck.pdf">📑 Pitch deck</a> &nbsp;·&nbsp;
+  <a href="docs/Hakdaar_Pitch_Deck.pdf">📑 Pitch deck (PDF)</a> · <a href="docs/Hakdaar_Pitch_Deck.pptx">PowerPoint</a> &nbsp;·&nbsp;
   <a href="docs/BUILT_WITH_WISPR_FLOW.md">🎙 How it was built by voice</a> &nbsp;·&nbsp;
   <a href="docs/SCHEMES.md">📋 Schemes covered</a>
 </p>
