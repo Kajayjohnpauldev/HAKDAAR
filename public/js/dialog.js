@@ -193,7 +193,8 @@
       const keys = Object.keys(found).filter((k) => this.slots[k]);
       for (const k of keys) { this.profile[k] = found[k]; this.history.push({ slot: k }); }
       if (!keys.length) return this.askNext(this.t('intro_nothing'));
-      const summary = keys.map((k) => this.slots[k].display(found[k])).join(', ');
+      const summary = keys.map((k) => (this.slots[k].kind === 'yesno' ? (found[k] ? this.t('f_' + k) : null) : this.slots[k].display(found[k])))
+        .filter(Boolean).join(', ');
       return this.askNext(this.t('heard_intro', { v: summary }));
     }
 
