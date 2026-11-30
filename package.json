@@ -1,0 +1,14 @@
+{
+  "name": "hakdaar",
+  "version": "1.0.0",
+  "description": "Voice-first assistant that helps people in India find and apply for the government schemes they are owed, in Telugu, Hindi or English.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

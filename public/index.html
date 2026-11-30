@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta name="description" content="Hakdaar: speak in Telugu, Hindi or English to find and apply for the government schemes you are owed.">
+  <title>Hakdaar · హక్‌దార్ · हकदार</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b3d2e'/%3E%3Crect x='25' y='12' width='14' height='26' rx='7' fill='%23f2a900'/%3E%3Cpath d='M18 32a14 14 0 0 0 28 0M32 46v7' stroke='%23fbf7ef' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="16" fill="#0b3d2e"/><rect x="25" y="12" width="14" height="26" rx="7" fill="#f2a900"/><path d="M18 32a14 14 0 0 0 28 0M32 46v7" stroke="#fbf7ef" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      </span>
+      <div>
+        <div class="name">Hakdaar <span class="alt">హక్‌దార్ · हकदार</span></div>
+        <div class="tag" id="tagline">Speak. Find what you are owed.</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <label class="switch" title="Listen again automatically after Hakdaar speaks">
+        <input type="checkbox" id="handsfree" checked>
+        <span class="track"><span class="thumb"></span></span>
+        <span class="switch-label" id="handsfreeLabel">Hands-free</span>
+      </label>
+      <button class="ghost" id="langBtn" hidden aria-label="Change language">🌐</button>
+      <button class="ghost" id="restartBtn" hidden>Start again</button>
+    </div>
+  </header>
+
+  <div class="banner" id="banner" hidden role="status"></div>
+
+  <main>
+    <!-- 1. language -->
+    <section id="langScreen" class="screen">
+      <h1 class="lang-title">ఏ భాష? · कौन सी भाषा? · Which language?</h1>
+      <div class="lang-grid">
+        <button class="lang-card" data-lang="te"><span class="big">తెలుగు</span><span class="small">Telugu</span></button>
+        <button class="lang-card" data-lang="hi"><span class="big">हिंदी</span><span class="small">Hindi</span></button>
+        <button class="lang-card" data-lang="en"><span class="big">English</span><span class="small">ఇంగ్లీష్ · अंग्रेज़ी</span></button>
+      </div>
+      <p class="lang-hint">Tap once. After that, just talk.<br>ఒక్కసారి నొక్కండి, తర్వాత మాట్లాడండి. · एक बार दबाइए, फिर बस बोलिए।</p>
+    </section>
+
+    <!-- 2. conversation -->
+    <section id="chatScreen" class="screen" hidden>
+      <div class="profile" id="profileBox" hidden>
+        <div class="profile-title" id="profileTitle">What I know so far</div>
+        <div class="chips" id="profileChips"></div>
+      </div>
+
+      <div class="log" id="log" aria-live="polite"></div>
+
+      <div class="results" id="results" hidden>
+        <h2 id="resultsTitle">Schemes you may get</h2>
+        <ol class="cards" id="resultCards"></ol>
+      </div>
+
+      <div class="done" id="done" hidden></div>
+    </section>
+  </main>
+
+  <!-- input dock -->
+  <footer class="dock" id="dock" hidden>
+    <div class="options" id="options"></div>
+    <div class="keypad" id="keypad" hidden>
+      <div class="keypad-display" id="keypadDisplay"></div>
+      <div class="keys" id="keys"></div>
+    </div>
+    <form class="type-row" id="typeRow" hidden>
+      <input id="typeInput" autocomplete="off" placeholder="…">
+      <button type="submit" id="typeSend">Send</button>
+    </form>
+    <div class="mic-row">
+      <button class="link" id="typeToggle" type="button">Type instead</button>
+      <button class="mic" id="mic" aria-label="Tap and speak">
+        <span class="ring" id="ring"></span>
+        <svg viewBox="0 0 24 24" width="38" height="38" aria-hidden="true"><path fill="currentColor" d="M12 15a4 4 0 0 0 4-4V5a4 4 0 0 0-8 0v6a4 4 0 0 0 4 4Zm6.5-4a.75.75 0 0 0-1.5 0 5 5 0 0 1-10 0 .75.75 0 0 0-1.5 0 6.5 6.5 0 0 0 5.75 6.45V20H9a.75.75 0 0 0 0 1.5h6a.75.75 0 0 0 0-1.5h-2.25v-2.55A6.5 6.5 0 0 0 18.5 11Z"/></svg>
+      </button>
+      <button class="link" id="numToggle" type="button">123</button>
+    </div>
+    <div class="status" id="status">Tap and speak</div>
+    <div class="interim" id="interim"></div>
+  </footer>
+
+  <script src="js/nlu.js"></script>
+  <script src="js/schemes.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/dialog.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
