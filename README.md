@@ -4,6 +4,12 @@
 
 Built for the Scaler × Wispr Flow *Build for Bharat* hackathon, theme **Public infrastructure and civic services**.
 
+**Try it live:** https://kajayjohnpauldev.github.io/hakdaar/ (Chrome or Edge, allow the microphone) · **Pitch deck:** [docs/Hakdaar_Pitch_Deck.pdf](docs/Hakdaar_Pitch_Deck.pdf)
+
+| Telugu: what you may get, best first | Unsure? It reads back | Reference number + documents |
+|---|---|---|
+| ![results](docs/screenshots/te-results.png) | ![read-back](docs/screenshots/te-readback.png) | ![done](docs/screenshots/te-done.png) |
+
 ![Hakdaar results in English](docs/screenshots/en-results.png)
 
 ---
